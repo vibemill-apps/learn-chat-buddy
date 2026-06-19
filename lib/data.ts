@@ -15,3 +15,4 @@ export const suggestedPrompts: string[] = [
   "Walk me through the Krebs cycle (verbal)",
   "I'm stuck on recursion in Python (visual)",
 ];
+// good enough
