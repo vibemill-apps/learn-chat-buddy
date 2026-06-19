@@ -16,3 +16,4 @@ export const suggestedPrompts: string[] = [
   "I'm stuck on recursion in Python (visual)",
 ];
 // good enough
+// recheck this
